@@ -1,0 +1,131 @@
+{
+  "ar_1": {
+    "frames": 368,
+    "tracked": 338,
+    "fps": 4.21690634068761,
+    "corner_step_rms_px": 2.8816185880329175,
+    "stationary_detected_frames": 75,
+    "tracked_pct": 91.84782608695652,
+    "absent_20_22s_detections": 1
+  },
+  "ar_0.4": {
+    "frames": 368,
+    "tracked": 339,
+    "fps": 4.058039980074691,
+    "corner_step_rms_px": 2.59695063056996,
+    "stationary_detected_frames": 75,
+    "tracked_pct": 92.1195652173913,
+    "absent_20_22s_detections": 2
+  },
+  "case1": {
+    "dlt_frobenius": 5.392478105003877e-15,
+    "panorama_pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 449,
+        "inlier_ratio": 0.9933184855233853,
+        "reprojection_px": 0.0012390931283016158
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 407,
+        "inlier_ratio": 1.0,
+        "reprojection_px": 0.00045736483490844585
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 431,
+        "inlier_ratio": 1.0,
+        "reprojection_px": 0.00015065702352802616
+      }
+    ],
+    "ar": {
+      "frames": 12,
+      "tracked": 12,
+      "fps": 12.753206953318582
+    }
+  },
+  "case2": {
+    "dlt_frobenius": 5.392478105003877e-15,
+    "panorama_pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 465,
+        "inlier_ratio": 1.0,
+        "reprojection_px": 0.0014272052371899937
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 482,
+        "inlier_ratio": 1.0,
+        "reprojection_px": 0.0007296408221951599
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 442,
+        "inlier_ratio": 0.997737556561086,
+        "reprojection_px": 0.001688537822969855
+      }
+    ],
+    "ar": {
+      "frames": 12,
+      "tracked": 12,
+      "fps": 12.079079316770686
+    }
+  },
+  "case3": {
+    "dlt_frobenius": 5.392478105003877e-15,
+    "panorama_pairs": [
+      {
+        "pair": [
+          1,
+          0
+        ],
+        "matches": 427,
+        "inlier_ratio": 0.9953161592505855,
+        "reprojection_px": 0.00017241998363285918
+      },
+      {
+        "pair": [
+          2,
+          1
+        ],
+        "matches": 366,
+        "inlier_ratio": 0.9918032786885246,
+        "reprojection_px": 0.004434855341321281
+      },
+      {
+        "pair": [
+          3,
+          2
+        ],
+        "matches": 369,
+        "inlier_ratio": 0.991869918699187,
+        "reprojection_px": 0.0019448543615602494
+      }
+    ],
+    "ar": {
+      "frames": 12,
+      "tracked": 12,
+      "fps": 13.140105167074152
+    }
+  }
+}
